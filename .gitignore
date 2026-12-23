@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build & cache
+.next/
+out/
+dist/
+build/
+
+# Environment & Secrets (NEVER commit real secrets)
+.env
+.env*.local
+!.env.example
+
+# Local databases / temp data / logs
+data/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mobile Capacitor native build artifacts
+android/
+ios/
+.capacitor/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
